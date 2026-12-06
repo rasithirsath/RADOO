@@ -1,20 +1,30 @@
-# Created by https://www.toptal.com/developers/gitignore/api/react
-# Edit at https://www.toptal.com/developers/gitignore?templates=react
+# Dependencies
+node_modules/
+bower_components/
 
-### react ###
-.DS_*
+# Logs
 *.log
-logs
+logs/
+
+# Environment variables
+.env
+.env.*
+
+# Build files
+dist/
+build/
+
+# Operating system
+.DS_Store
+
+# Backups
 **/*.backup.*
 **/*.back.*
 
-node_modules
-bower_components
-
+# IDE
 *.sublime*
 
-psd
+# Design files
+*.psd
 thumb
-sketch
-
-# End of https://www.toptal.com/developers/gitignore/api/react
+*.sketch
